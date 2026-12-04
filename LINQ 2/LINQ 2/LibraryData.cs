@@ -13,31 +13,6 @@ namespace LINQ_2
         public decimal Price { get; set; }
         public int CopiesInStock { get; set; }
 
-        //public override bool Equals(object? obj)
-        //{
-        //    if (obj is not Book upcoming)
-        //        return false;
-
-        //    if (BookId == upcoming.BookId
-        //        && Title == upcoming.Title
-        //        && Genre == upcoming.Genre
-        //        && Price == upcoming.Price
-        //        && CopiesInStock == upcoming.CopiesInStock)
-        //    {
-        //        return true;
-        //    }
-
-        //    return false;
-        //}
-
-        //public override int GetHashCode()
-        //{
-        //    return this.BookId.GetHashCode() ^ this.Title.GetHashCode()
-        //       ^ this.Genre.GetHashCode()
-        //       ^ this.Price.GetHashCode()
-        //       ^ this.CopiesInStock.GetHashCode();
-        //}
-
         public override string ToString()
             => $"BookId:{BookId},Title:{Title},Genre :: {Genre},Price:{Price},CopiesInStock:{CopiesInStock}";
 
